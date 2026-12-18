@@ -1,0 +1,26 @@
+# Build Your Own Git
+
+> Material detalhado: [`topics/10-build-your-own/git/`](../../topics/10-build-your-own/git/README.md).
+
+## Objetivo
+Construir do zero: objetos (blob/tree/commit), índice e `init`/`add`/`commit` mínimos.
+
+## Etapas
+1. Defina o escopo mínimo e escreva o primeiro teste.
+2. Implemente o núcleo em passos pequenos, commitando a cada passo verde.
+3. Documente o que foi simplificado em relação à ferramenta real.
+
+## Tutoriais externos
+- [EN] [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x)
+- [EN] [Crafting Interpreters](https://craftinginterpreters.com/)
+- [PT] [TODO: verificar URL estável]
+
+> Links marcados por idioma. Onde não há fonte oficial/estável confirmada, fica `[TODO: verificar URL estável]` em vez de um link inventado.
+
+## Prova de construção
+Escolher 1 componente por ciclo e entregar um MVP funcional com testes.
+
+## Checklist de progresso
+- [ ] Escopo mínimo definido
+- [ ] Núcleo implementado com testes
+- [ ] README de trade-offs escrito

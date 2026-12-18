@@ -10,7 +10,10 @@ Obrigado por querer construir junto! Regras simples:
 5. Abra o PR preenchendo o template (o que foi construído, como testar, checklist).
 
 ## Commits
-Conventional Commits: `feat(python): ...`, `docs(roadmaps): ...`, `test(apis): ...`.
+Conventional Commits, por exemplo:
+- `feat(logic): add sliding window solver`
+- `docs(system-design): add caching trade-offs`
+- `test(logic): cover edge cases`
 Veja `docs/convencoes.md`.
 
 ## Links externos
