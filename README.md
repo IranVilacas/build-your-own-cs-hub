@@ -1,6 +1,6 @@
 # Build Your Own CS Hub
 
-<p align="center"><img src="assets/logo-peste-negra.svg" alt="Peste Negra — marca dos projetos do Iran" width="720"></p>
+<p align="center"><img src="assets/logo-iran-vilacas.svg" alt="Iran Vilacas — marca dos projetos" width="720"></p>
 
 Repositório prático de estudos em Ciência da Computação e Engenharia de Software guiado por **aprender construindo** (*learn by building*), em vez de leitura passiva.
 
