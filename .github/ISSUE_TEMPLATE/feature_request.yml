@@ -1,0 +1,22 @@
+name: "💡 Ideia / novo conteúdo"
+description: Novo exercício, tópico, link ou melhoria
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a ideia?
+    validations:
+      required: true
+  - type: textarea
+    id: prova
+    attributes:
+      label: Qual seria a prova de construção?
+      placeholder: Código, diagrama, benchmark ou relatório que valida o aprendizado.
+    validations:
+      required: true
+  - type: input
+    id: topico
+    attributes:
+      label: Tópico relacionado (01–11)

@@ -1,0 +1,28 @@
+name: "🏗️ Prova de construção"
+description: Entregar a prova de um tópico (código, diagrama, benchmark ou relatório)
+title: "prova: "
+labels: ["prova-de-construcao"]
+body:
+  - type: input
+    id: topico
+    attributes:
+      label: Tópico (01–11) e pasta
+    validations:
+      required: true
+  - type: textarea
+    id: entregavel
+    attributes:
+      label: O que foi construído?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduzir
+    attributes:
+      label: Como rodar / reproduzir
+      placeholder: "Comandos exatos, ex.: make test"
+    validations:
+      required: true
+  - type: textarea
+    id: aprendizado
+    attributes:
+      label: O que aprendi / o que travou
