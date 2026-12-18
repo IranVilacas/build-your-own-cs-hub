@@ -1,5 +1,7 @@
 # Build Your Own CS Hub
 
+<p align="center"><img src="assets/logo-cyberleek.svg" alt="CyberLeek — marca dos projetos do Iran" width="720"></p>
+
 Repositório prático de estudos em Ciência da Computação e Engenharia de Software guiado por **aprender construindo** (*learn by building*), em vez de leitura passiva.
 
 > Regra do projeto: cada tópico exige pelo menos uma **prova de construção** (código, teste, diagrama, script ou experimento) e referências externas em múltiplos idiomas.

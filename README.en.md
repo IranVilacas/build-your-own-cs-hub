@@ -1,5 +1,7 @@
 # build-your-own-cs-hub
 
+<p align="center"><img src="assets/logo-cyberleek.svg" alt="CyberLeek — Iran's project brand" width="720"></p>
+
 > **Learn by building.** A practical hub for studying computer science and software
 > engineering: every topic ends with a **proof of building** — running code, a diagram,
 > a benchmark, or a report — not just passive reading.
