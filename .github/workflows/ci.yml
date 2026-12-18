@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependências de teste
+        run: pip install -r topics/01-logica-python/requirements-dev.txt
+      - name: Pytest — tópico 1 (lógica com Python)
+        run: python -m pytest topics/01-logica-python/tests -q
+      - name: Pytest — tópico 4 (mock de APIs, sem rede)
+        run: python -m pytest topics/04-apis-publicas/tests -q
